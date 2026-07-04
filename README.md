@@ -1,196 +1,61 @@
-# 📰 Optimized Fake News Detection using PSO and XGBoost
+# Fake News Detection using PSO and XGBoost
 
-## 📌 Overview
+## Overview
 
-This project is an intelligent **Fake News Detection System** that combines **Particle Swarm Optimization (PSO)** and **XGBoost** to improve the accuracy and efficiency of fake news classification.
+This project is a Fake News Detection System developed using Machine Learning. It combines Particle Swarm Optimization (PSO) and XGBoost to improve the accuracy and efficiency of fake news classification.
 
-The system preprocesses news articles using **Natural Language Processing (NLP)** techniques, converts the text into numerical features using **TF-IDF**, and applies **Particle Swarm Optimization (PSO)** to select the most relevant features. The optimized features are then classified using the **XGBoost** algorithm.
+The system preprocesses news articles using Natural Language Processing (NLP), extracts features using TF-IDF, selects the most important features using PSO, and classifies news as Real or Fake using the XGBoost algorithm.
 
-A user-friendly **Flask-based web application** built with **HTML, CSS, and JavaScript** allows users to upload the dataset, perform feature selection, and predict whether a news article is **Real** or **Fake** in real time.
+A Flask-based web application with an interactive HTML, CSS, and JavaScript interface allows users to load the dataset, perform predictions, and view results in real time.
 
----
+## Features
 
-## 🎯 Features
+- Fake News Detection
+- TF-IDF Feature Extraction
+- PSO-based Feature Selection
+- XGBoost Classification
+- Real-time Prediction
+- Interactive Flask Web Interface
+- Dataset Preview
+- Model Accuracy Display
+- Highlighted Important Features
 
-- 📰 Fake News Detection
-- ⚡ TF-IDF Feature Extraction
-- 🧠 PSO-based Feature Selection
-- 🚀 XGBoost Classifier
-- 📊 Model Accuracy Display
-- 🔍 Highlighted Important Features
-- 🌐 Interactive Flask Web Interface
-- 📂 Dataset Preview
-- 📈 Real-time Prediction
+## Technologies Used
 
----
-
-## 🏗️ System Workflow
-
-```
-Dataset
-   │
-   ▼
-Data Preprocessing
-(Tokenization, Stopword Removal,
-Punctuation Removal, Lemmatization)
-   │
-   ▼
-TF-IDF Feature Extraction
-   │
-   ▼
-Particle Swarm Optimization (PSO)
-(Feature Selection)
-   │
-   ▼
-XGBoost Classifier
-   │
-   ▼
-Prediction
-(Real / Fake)
-   │
-   ▼
-Flask Web Application
-```
-
----
-
-## 🛠️ Technologies Used
-
-### Programming Languages
 - Python
+- Flask
+- XGBoost
+- Particle Swarm Optimization (PSO)
+- Scikit-learn
+- NLTK
+- Pandas
+- NumPy
 - HTML
 - CSS
 - JavaScript
 
-### Framework
-- Flask
+## Project Workflow
 
-### Machine Learning
-- XGBoost
-- Scikit-learn
-- Particle Swarm Optimization (PSO)
+1. Load the dataset.
+2. Preprocess the text using NLP techniques.
+3. Extract features using TF-IDF.
+4. Select the most relevant features using PSO.
+5. Classify the news using XGBoost.
+6. Display the prediction through the web interface.
 
-### NLP
-- NLTK
-- TF-IDF Vectorizer
+## Model Performance
 
-### Libraries
-- Pandas
-- NumPy
-- Joblib
-- Pickle
+- Accuracy: **99.71%**
 
----
+## Future Enhancements
 
-## 📂 Project Structure
-
-```
-Fake-News-Detection/
-│
-├── api.py
-├── train_model.py
-├── templates/
-│   └── index.html
-├── static/
-│
-├── models/
-│   ├── xgboost_model.pkl
-│   ├── tfidf_vectorizer.pkl
-│   └── selected_features.pkl
-│
-├── dataset/
-│   └── cleaned_combined_news_dataset.csv
-│
-├── requirements.txt
-└── README.md
-```
-
----
-
-## ⚙️ Installation
-
-### Clone the repository
-
-```bash
-git clone https://github.com/yourusername/Fake-News-Detection.git
-```
-
-```bash
-cd Fake-News-Detection
-```
-
-### Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### Run the application
-
-```bash
-python api.py
-```
-
-Open your browser and visit
-
-```
-http://127.0.0.1:5000
-```
-
----
-
-## 📖 How It Works
-
-1. Load the news dataset.
-2. The text is preprocessed using NLP techniques.
-3. TF-IDF converts the text into numerical vectors.
-4. PSO selects the most informative features.
-5. XGBoost predicts whether the news is **Real** or **Fake**.
-6. The result is displayed through an interactive Flask web interface.
-
----
-
-## 📊 Model Performance
-
-| Metric | Value |
-|---------|-------|
-| Accuracy | **99.71%** |
-| Feature Selection | Particle Swarm Optimization |
-| Classifier | XGBoost |
-
----
-
-## 📷 Application Features
-
-- Load Dataset
-- PSO Feature Selection
-- Real-Time Fake News Prediction
-- Feature Highlighting
-- Accuracy Display
-- Modern Interactive GUI
-
----
-
-## 🚀 Future Improvements
-
-- Support for multilingual fake news detection.
-- Integrate Explainable AI (SHAP/LIME) for prediction explanation.
-- Detect fake news from images and videos.
-- Develop a browser extension for real-time fact checking.
+- Support multilingual fake news detection.
+- Add Explainable AI (XAI) for prediction explanation.
 - Deploy the application on cloud platforms.
-- Build Android and iOS mobile applications.
+- Develop a browser extension for real-time fake news detection.
 
----
-
-## 👨‍💻 Developed By
+## Author
 
 **Muiz Musharrif Takey**
 **Owais Arif Batte**
 **Rahil Mazgaonkar**
-Final Year B.E. Computer Science & Engineering (Artificial Intelligence & Machine Learning)
-
----
-
-## 📜 License
-
-This project is developed for educational and research purposes.
